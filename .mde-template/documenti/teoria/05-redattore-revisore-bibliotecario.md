@@ -74,7 +74,7 @@ Un ruolo senza persona è un ruolo aperto: i suoi agenti non partono finché qua
 2. Il redattore scrive la sintesi, aggiorna due pagine di concetto, l'indice e il registro.
 3. Il revisore trova un'affermazione senza fonte e un link sbagliato, e lo dice.
 4. La persona rimanda al redattore, che corregge. La persona approva.
-5. Qualche fonte dopo, la persona lancia il bibliotecario: il suo controllo trova una pagina orfana, e la persona decide
+5. Qualche fonte dopo, la persona avvia il workflow del controllo: il suo controllo trova una pagina orfana, e la persona decide
    di collegarla.
 
 Ogni passo è un commit: alla fine si vede chi ha fatto che cosa, e quando.

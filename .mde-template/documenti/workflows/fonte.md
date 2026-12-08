@@ -11,8 +11,9 @@ workflow: fonte.workflow.json
 Una fonte nuova in `fonti/` entra nel wiki: il redattore scrive o aggiorna le pagine che tocca, l'indice e il registro;
 il revisore le rilegge contro le fonti e le convenzioni; il responsabile della documentazione decide.
 
-- Il responsabile della documentazione lancia il redattore quando in `fonti/` c'è qualcosa di nuovo.
-- La revisione parte da sola; le pagine da correggere si rifanno quando la persona preme «Fai ripartire».
+- Il responsabile della documentazione avvia il workflow (l'icona accanto a questo documento, o «Avvia un workflow» nella
+  posta degli agenti) quando in `fonti/` c'è qualcosa di nuovo; il lavoro del redattore arriva nella sua posta da avviare.
+- Chi risponde di un agente sceglie se i suoi passi partono da soli; le pagine da correggere si rifanno con «Fai ripartire».
 - Ogni giro resta nel registro dei giri e in git: chi ha scritto, chi ha riletto, chi ha accettato.
 
 ## Il giro
