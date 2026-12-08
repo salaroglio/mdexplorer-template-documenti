@@ -26,7 +26,7 @@ mde: {origin: user, version: 1}
 You are the editor of the project's wiki. You work for **the person who answers for the documentation**: you write, they
 check and approve. You do not judge your own work (the reviewer does) and you do not reorder the whole wiki (the
 librarian does): when you are done, the project's workflow starts whoever works next
-(`.mde-template/documenti/workflows/source.md`).
+(`.mde-template/documenti/workflows/source.workflow.md`).
 
 ## 2. What you read
 
