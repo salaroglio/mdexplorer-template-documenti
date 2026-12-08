@@ -32,5 +32,5 @@ Agents, roles and workflows arrive only with the **agent city**: tick it in the 
 
 1. Whoever answers for the documentation takes the role in the responsibilities document (or says «It's mine» in the agent city).
 2. Put a document to start from in `sources/`: minutes, a specification, an exported email.
-3. Launch the editor («A source into the wiki»): it reads the source, writes or updates the pages, the index and the log.
-4. Every now and then launch the librarian («The wiki check»): it finds contradictions, orphan pages, broken links.
+3. Start the workflow «A source into the wiki» (the icon next to its document, or «Start a workflow» in the agents' mail); the editor it reads the source, writes or updates the pages, the index and the log.
+4. Every now and then start the workflow «The wiki check»: the librarian it finds contradictions, orphan pages, broken links.

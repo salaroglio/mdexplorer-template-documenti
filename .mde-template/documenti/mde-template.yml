@@ -3,9 +3,9 @@ id: documenti
 kind: foundation
 title: Document Driven Development
 description: "The project's wiki, written and kept in order with the agents: the sources stay untouched, the pages grow, the index and the log say what is there and what changed."
-version: 2.0.0
+version: 3.0.0
 requires:
-  mde: 2026.10.21.2
+  mde: 2026.12.06.14
 languages:
   it: { structure: main, example: esempio }
   en: { structure: en, example: example }
