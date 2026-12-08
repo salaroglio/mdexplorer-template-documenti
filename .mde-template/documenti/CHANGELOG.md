@@ -2,6 +2,7 @@
 
 ## 3.0.0 — 2026-12-08
 - ⚠️ incompatibile: i workflow sono nella forma nuova (versione 4) e chiedono MdExplorer 2026.12.06.14 o più nuovo. Il giro comincia avviando il workflow; ogni agente ha il suo prompt, e chi risponde di un agente sceglie se i suoi passi partono da soli. Cosa fare: aggiorna MdExplorer prima del template, poi dai di nuovo fiducia ai tre agenti. I giri aperti con la versione 2 finiscono con quella.
+- I documenti dei workflow si chiamano ora `fonte.workflow.md` e `controllo.workflow.md`, come i loro JSON: nell'albero hanno accanto l'icona per avviarli. Un progetto con la versione 2 va ricreato, o i percorsi vanno corretti a mano in `.development.yml`.
 
 ## 2.0.0 — 2026-10-21
 - ⚠️ incompatibile: il template è nel formato 2 e chiede MdExplorer 2026.10.21.2 o più nuovo. Agenti, ruoli e workflow arrivano solo con la città degli agenti accesa; le skill stanno nella cartella del template e MDE le copia in .claude/skills/. Cosa fare: aggiorna MdExplorer prima di aggiornare il template; senza la città, accendila dalle impostazioni del progetto per avere gli agenti.
