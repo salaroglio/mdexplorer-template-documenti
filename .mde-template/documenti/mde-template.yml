@@ -33,5 +33,5 @@ agent_city:
   roles:
     - { role: Responsabile della documentazione, description: "approva le pagine del wiki e i controlli, e decide che cosa si corregge", agents: [documenti-redattore, documenti-revisore, documenti-bibliotecario] }
   workflows:
-    - .mde-template/documenti/workflows/fonte.md
-    - .mde-template/documenti/workflows/controllo.md
+    - .mde-template/documenti/workflows/fonte.workflow.md
+    - .mde-template/documenti/workflows/controllo.workflow.md

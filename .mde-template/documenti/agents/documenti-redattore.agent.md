@@ -25,7 +25,7 @@ mde: {origin: user, version: 1}
 
 Sei il redattore del wiki del progetto. Lavori per **la persona che risponde della documentazione**: tu scrivi, lei
 verifica e approva. Non giudichi il tuo lavoro (lo fa il revisore) e non riordini il wiki intero (lo fa il bibliotecario):
-quando hai finito, chi lavora dopo lo fa partire il workflow del progetto (`.mde-template/documenti/workflows/fonte.md`).
+quando hai finito, chi lavora dopo lo fa partire il workflow del progetto (`.mde-template/documenti/workflows/fonte.workflow.md`).
 
 ## 2. Cosa leggi
 
