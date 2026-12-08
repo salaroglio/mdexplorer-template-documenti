@@ -25,5 +25,5 @@ agent_city:
   roles:
     - { role: Documentation owner, description: "approves the wiki pages and the checks, and decides what gets fixed", agents: [documenti-editor, documenti-reviewer, documenti-librarian] }
   workflows:
-    - .mde-template/documenti/workflows/source.md
-    - .mde-template/documenti/workflows/check.md
+    - .mde-template/documenti/workflows/source.workflow.md
+    - .mde-template/documenti/workflows/check.workflow.md
