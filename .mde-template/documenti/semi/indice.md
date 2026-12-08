@@ -10,7 +10,7 @@ L'elenco di tutte le pagine del wiki, con una riga che dice che cosa c'è in cia
 
 - Lo aggiorna il redattore a ogni fonte; il bibliotecario controlla che indice e pagine corrispondano.
 - Le convenzioni stanno nella skill `documenti-wiki`.
-- Per ora il wiki è vuoto: metti una fonte in `fonti/` e lancia il redattore.
+- Per ora il wiki è vuoto: metti una fonte in `fonti/` e avvia il workflow «Una fonte nel wiki».
 
 ## Concetti
 

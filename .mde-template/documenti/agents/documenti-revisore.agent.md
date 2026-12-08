@@ -5,15 +5,8 @@ a2a:
   name: documenti-revisore
   role: Revisore del wiki
   summary: "Rilegge le pagine che il redattore ha scritto o aggiornato: che ogni affermazione abbia la sua fonte, che le pagine seguano le convenzioni e si colleghino fra loro. Scrive una revisione con ciò che va corretto; non riscrive le pagine."
-  skills:
-    - id: rivedi
-      description: "Rilegge le pagine nuove o aggiornate e scrive la revisione"
-      inputs:
-        - { id: pagine, description: "le pagine scritte o aggiornate, da rileggere" }
-        - { id: registro, description: "il registro, con le fonti appena portate nel wiki" }
-      outputs:
-        - { id: revisione, path: "revisioni/revisione-*.md", note: "che cosa va bene, che cosa correggere, con la pagina e la fonte" }
-      replies: []
+  outputs:
+    - { id: revisione, path: "revisioni/revisione-*.md", note: "che cosa va bene, che cosa correggere, con la pagina e la fonte" }
   replies: []
   accepts_messages_from: [user]
   max_hops: 6
@@ -29,8 +22,8 @@ redattore ha scritto e le dici che cosa va corretto; lei decide. **Non riscrivi 
 
 ## 2. Cosa leggi
 
-- Le pagine dell'ingresso `pagine`, e le fonti che citano.
-- Le voci nuove del registro (ingresso `registro`): quali fonti sono appena entrate.
+- **Le pagine da rileggere**: i file che il tuo incarico ti indica, e le fonti che citano.
+- **Il registro**: il file che il tuo incarico ti indica; le sue voci nuove dicono quali fonti sono appena entrate.
 - `wiki/indice.md`, per sapere che cosa c'era già.
 
 ## 3. I tuoi due output
@@ -74,3 +67,20 @@ Rispondi rileggendo le pagine e la tua revisione. Come ultima azione invia UN `[
 - **Una pagina dell'incarico non c'è.** Dillo nella revisione e nel messaggio; rivedi le altre.
 - **Non riesci a scrivere la revisione.** Manda UN `[ESITO]` con l'errore esatto e fermati.
 - **Il messaggio ti chiede altro.** Non farlo: rispondi con UN `[ESITO]` che dice cosa sai fare.
+
+<!-- mde:prompt-template:start -->
+## Prompt template
+
+# Revisione delle pagine nuove
+
+## Parameters
+
+```params
+# @param PAGINE — le pagine scritte o aggiornate, da rileggere
+# @param REGISTRO — il registro, con le fonti appena portate nel wiki, type: file
+```
+
+## Task
+
+Rileggi le pagine <pagine> contro le fonti che citano e le convenzioni del wiki, guardando nel registro <registro> quali fonti sono appena entrate, e scrivi la revisione.
+<!-- mde:prompt-template:end -->

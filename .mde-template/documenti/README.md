@@ -32,5 +32,5 @@ Agenti, ruoli e workflow arrivano solo con la **città degli agenti**: spuntala 
 
 1. Chi risponde della documentazione prende il ruolo nel documento delle responsabilità (o dice «È mio» nella città degli agenti).
 2. Metti in `fonti/` un documento da cui partire: un verbale, una specifica, una mail esportata.
-3. Lancia il redattore («Una fonte nel wiki»): legge la fonte, scrive o aggiorna le pagine, l'indice e il registro.
-4. Ogni tanto lancia il bibliotecario («Il controllo del wiki»): trova contraddizioni, pagine orfane, collegamenti rotti.
+3. Avvia il workflow «Una fonte nel wiki» (l'icona accanto al suo documento, o «Avvia un workflow» nella posta degli agenti); il redattore legge la fonte, scrive o aggiorna le pagine, l'indice e il registro.
+4. Ogni tanto avvia il workflow «Il controllo del wiki»: il bibliotecario trova contraddizioni, pagine orfane, collegamenti rotti.

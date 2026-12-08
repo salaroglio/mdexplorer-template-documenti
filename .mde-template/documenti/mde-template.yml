@@ -3,9 +3,9 @@ id: documenti
 kind: foundation
 title: Document Driven Development
 description: "Il wiki del progetto, scritto e tenuto in ordine con gli agenti: le fonti restano intatte, le pagine crescono, l'indice e il registro dicono che cosa c'è e che cosa è cambiato."
-version: 2.0.0
+version: 3.0.0
 requires:
-  mde: 2026.10.21.2
+  mde: 2026.12.06.14
 languages:
   it: { structure: main, example: esempio }
   en: { structure: en, example: example }
