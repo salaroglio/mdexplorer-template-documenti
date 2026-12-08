@@ -12,7 +12,7 @@ Every now and then the wiki is checked as a whole, the way a librarian would: co
 pages nobody links, concepts without a page, broken links. The librarian writes the report, the documentation owner
 decides what gets fixed.
 
-- The documentation owner launches it, for example after a few new sources or before a delivery.
+- The documentation owner starts it (the icon next to this document, or «Start a workflow» in the agents' mail), for example after a few new sources or before a delivery.
 - The librarian does not fix: it proposes. The fixes are made by the editor with a source, or by the person by hand.
 - The report stays in `reviews/`, the round in the round log.
 

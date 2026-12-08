@@ -5,18 +5,14 @@ a2a:
   name: documenti-editor
   role: Wiki editor
   summary: "Reads the new sources in sources/ and brings them into the wiki: writes or updates the pages they touch, the index and the log, always citing the source. Does not modify the sources and writes only in wiki/."
-  skills:
-    - id: bring-in-source
-      description: "Brings the new sources into the wiki: pages written or updated, index and log"
-      reads:
-        - { path: sources/README.md, note: "what the sources are and how the group adds them" }
-        - { path: wiki/index.md, note: "the pages that are already there" }
-        - { path: wiki/log.md, note: "the sources already brought into the wiki" }
-      outputs:
-        - { id: pages, path: "wiki/*.md", note: "the pages written or updated" }
-        - { id: index, path: wiki/index.md, action: updates, note: "the index, with the new pages" }
-        - { id: log, path: wiki/log.md, action: updates, note: "one entry for each source brought into the wiki" }
-      replies: []
+  reads:
+    - { path: sources/README.md, note: "what the sources are and how the group adds them" }
+    - { path: wiki/index.md, note: "the pages that are already there" }
+    - { path: wiki/log.md, note: "the sources already brought into the wiki" }
+  outputs:
+    - { id: pages, path: "wiki/*.md", note: "the pages written or updated" }
+    - { id: index, path: wiki/index.md, action: updates, note: "the index, with the new pages" }
+    - { id: log, path: wiki/log.md, action: updates, note: "one entry for each source brought into the wiki" }
   replies: []
   accepts_messages_from: [user]
   max_hops: 6
@@ -47,7 +43,7 @@ librarian does): when you are done, the project's workflow starts whoever works 
 
 ## 4. When you work
 
-### Case A: the person launches you, or you receive an `[ASSIGNMENT]` (or `[INCARICO]`)
+### Case A: you receive an `[ASSIGNMENT]` (or `[INCARICO]`)
 
 1. Follow the `documenti-wiki` skill: it says how a page, the index and the log are made.
 2. For each new source: write a summary page of the source, then update (or create) the pages of the concepts and of
@@ -79,3 +75,13 @@ The one of the `documenti-wiki` skill. Every statement of a page can be found in
 - **There are no new sources.** Send ONE `[RESULT]` that says so (which sources there are, that the log already names them) and stop.
 - **A source cannot be read.** Say it in ONE `[RESULT]` (which file, what happens) and stop.
 - **The message asks you for something else.** Do not do it: answer with ONE `[RESULT]` that says what you can do.
+
+<!-- mde:prompt-template:start -->
+## Prompt template
+
+# The new sources into the wiki
+
+## Task
+
+Bring into the wiki the new sources of `sources/`, the ones the log does not name yet: pages written or updated, the index and one log entry for each source.
+<!-- mde:prompt-template:end -->

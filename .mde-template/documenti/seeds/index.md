@@ -10,7 +10,7 @@ The list of all the wiki's pages, with one line that says what is in each. Whoev
 
 - The editor updates it with every source; the librarian checks that index and pages match.
 - The conventions are in the `documenti-wiki` skill.
-- For now the wiki is empty: put a source in `sources/` and launch the editor.
+- For now the wiki is empty: put a source in `sources/` and start the workflow «A source into the wiki».
 
 ## Concepts
 

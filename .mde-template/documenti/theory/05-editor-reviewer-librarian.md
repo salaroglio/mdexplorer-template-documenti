@@ -75,7 +75,7 @@ A role without a person is an open role: its agents do not start until someone t
 2. The editor writes the summary, updates two concept pages, the index and the log.
 3. The reviewer finds a statement without a source and a wrong link, and says so.
 4. The person sends it back to the editor, who fixes it. The person approves.
-5. A few sources later, the person launches the librarian: its check finds an orphan page, and the person decides to
+5. A few sources later, the person starts the check's workflow: its check finds an orphan page, and the person decides to
    link it.
 
 Every step is a commit: at the end you see who did what, and when.
